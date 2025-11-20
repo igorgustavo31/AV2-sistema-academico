@@ -1,4 +1,4 @@
-# 📚 SistAcademico - API RESTful de Gerenciamento Acadêmico
+# 📚 Sistema Academico - API RESTful de Gerenciamento Acadêmico
 
 Este projeto implementa uma **API RESTful** para o gerenciamento de um Sistema Acadêmico, permitindo operações CRUD (Create, Read, Update, Delete) nas principais entidades de um ambiente educacional.
 
